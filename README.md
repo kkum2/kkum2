@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1A1A2E,55:5A1A3C,100:FF4D8D&height=200&section=header&text=Bogyeom%20Park&fontSize=56&fontColor=FFFFFF&fontAlignY=42&desc=Founder%20%C2%B7%20Product%20Builder%20%C2%B7%20AI&descSize=18&descAlignY=66" />
+<img src="assets/banner.svg" width="100%" alt="Bogyeom Park" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1400&color=FF4D8D&center=true&vCenter=true&width=600&lines=Founder+%40+%ED%8E%98%EC%9D%B4%EC%A6%88%EB%A1%9C;Building+Flirdee%2C+an+AI-native+story+platform;Product+%C2%B7+Growth+%C2%B7+Full-stack+shipping" />
 
@@ -20,11 +20,11 @@
 
 <br/>
 
-## Featured Project
+## <img src="assets/wing.svg" width="22" /> Featured Project
 
 <table>
   <tr>
-    <td width="160" align="center"><b>Flirdee</b></td>
+    <td width="160" align="center"><img src="assets/wing.svg" width="44" alt="Flirdee wing" /><br/><b>Flirdee</b></td>
     <td>AI 캐릭터 기반 인터랙티브 스토리 서비스. 기획, 개발, 그로스까지 직접 운영<br/>
       <a href="https://flirdee.com"><img src="https://img.shields.io/badge/Web-flirdee.com-FF4D8D?style=flat-square" /></a>
       <a href="https://apps.apple.com/app/id6798527234"><img src="https://img.shields.io/badge/App_Store-iOS-1A1A2E?style=flat-square&logo=apple&logoColor=FF4D8D" /></a>
