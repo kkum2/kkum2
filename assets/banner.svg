@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14141F"/>
+      <stop offset="0.55" stop-color="#3D1530"/>
+      <stop offset="1" stop-color="#FF4D7A"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="7.7" y1="301" x2="353.9" y2="101.1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9C9C"/>
+      <stop offset="1" stop-color="#FF4343"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g opacity="0.07" transform="translate(860,-60) scale(1.15)">
+    <path d="M295.539 0C325.083 71.0057 227.946 125.343 201.088 139.678C245.852 141.011 266.891 135.677 285.244 129.344C260.176 160.013 225.708 175.348 191.688 184.682C216.756 187.682 250.329 185.015 258.658 182.33C253.585 190.886 236.087 203.218 158.914 232.001C134.523 241.098 117.393 255.596 107.075 269.922L182.675 278.285L109.172 294.232L125.78 367.741L82.4244 297.031L-0.000488281 287.745L70.0452 272.4C41.8669 224.196 41.7902 176.155 87.6621 141.993C142.725 100.987 266.443 57.3377 295.539 0Z" fill="#FFFFFF"/>
+  </g>
+  <g filter="url(#glow)" transform="translate(150,58) scale(0.5)">
+    <path d="M295.539 0C325.083 71.0057 227.946 125.343 201.088 139.678C245.852 141.011 266.891 135.677 285.244 129.344C260.176 160.013 225.708 175.348 191.688 184.682C216.756 187.682 250.329 185.015 258.658 182.33C253.585 190.886 236.087 203.218 158.914 232.001C134.523 241.098 117.393 255.596 107.075 269.922L182.675 278.285L109.172 294.232L125.78 367.741L82.4244 297.031L-0.000488281 287.745L70.0452 272.4C41.8669 224.196 41.7902 176.155 87.6621 141.993C142.725 100.987 266.443 57.3377 295.539 0Z" fill="url(#wing)"/>
+  </g>
+  <text x="340" y="160" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFFFFF" letter-spacing="-1">Bogyeom Park</text>
+  <text x="344" y="208" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#FFC2D4" letter-spacing="3">FOUNDER  ·  PRODUCT BUILDER  ·  AI</text>
+  <rect x="344" y="228" width="64" height="4" rx="2" fill="#FF4D7A"/>
+</svg>
